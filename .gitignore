@@ -1,0 +1,10 @@
+/dist/
+/target/
+/devtools/
+.playwright-mcp/
+__pycache__/
+*.cube
+fuzz/target/
+fuzz/artifacts/
+fuzz/Cargo.lock
+fuzz/corpus/

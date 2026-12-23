@@ -1,0 +1,11 @@
+[package]
+name = "icc2lut"
+version = "0.1.0"
+edition = "2024"
+description = "Calibrite PROFILER ICC v4 monitor profile to DaVinci Resolve monitor 3D LUT"
+authors = ["John HB <producer@frwks.studio>"]
+license = "GPL-3.0-only"
+publish = false
+
+[dependencies]
+lcms2 = "6.3.0"
